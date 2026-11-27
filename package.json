@@ -1,5 +1,5 @@
 {
-  "version": "8.5.2-b",
+  "version": "8.5.2-c",
   "name": "@s2a/cordova-plugin-googleplus",
   "cordova_name": "Google SignIn",
   "description": "Use your Google account to authenticate with the app.",
